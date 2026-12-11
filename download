@@ -1,0 +1,32 @@
+# ---------------------------------------------------------------
+# Competition data — never commit. See README "Data".
+# ---------------------------------------------------------------
+*.xlsx
+*.xls
+Client_Credit_Characteristics*
+Client_Risk_Status_Determination*
+
+# Tableau workbooks package their extract inside the file.
+# Committing a .twbx commits client-level rows.
+*.twbx
+*.twb
+*.hyper
+*.tde
+tableau_extract*
+local_only/
+
+# Aggregate exports are safe but belong with the notebook, not the repo
+exports/
+*.csv
+
+# ---------------------------------------------------------------
+# Build and environment
+# ---------------------------------------------------------------
+node_modules/
+*.pptx.bak
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
